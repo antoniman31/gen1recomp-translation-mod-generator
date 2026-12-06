@@ -1,2 +1,2 @@
-Pillow==11.3.0
+Pillow==13.0.0
 pyinstaller==6.14.2
